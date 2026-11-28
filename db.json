@@ -1,0 +1,268 @@
+{
+    "products":[
+  {
+    "id": 1,
+    "name": "Outta Love Oval Sunglasses",
+    "brand": "Le Specs",
+    "price": 65,
+    "rating": 4.9,
+    "stock": 12,
+    "description": "A sleek 90s-inspired oval silhouette crafted from lightweight polycarbonate with UV-protective tinted lenses. Effortless from sunny morning coffee runs to golden-hour boardwalk walks.",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=82",
+    "category": "Accessories"
+  },
+  {
+    "id": 2,
+    "name": "100% European Linen Relaxed Shirt",
+    "brand": "Quince",
+    "price": 34,
+    "rating": 4.8,
+    "stock": 21,
+    "description": "Breathable, OEKO-TEX certified European flax linen tailored in an easy, relaxed silhouette. Wear it unbuttoned over swimwear or tucked in for warm coastal evenings.",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=82",
+    "category": "Clothing"
+  },
+  {
+    "id": 3,
+    "name": "Unseen Sunscreen SPF 50",
+    "brand": "Supergoop!",
+    "price": 38,
+    "rating": 4.8,
+    "stock": 26,
+    "description": "A weightless, scentless, 100% invisible daily gel sunscreen with broad-spectrum SPF 50 protection. Glides on with a velvety, natural finish that doubles as a grippy makeup primer.",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=82",
+    "category": "Skincare"
+  },
+  {
+    "id": 4,
+    "name": "Boat and Tote Open-Top Medium",
+    "brand": "L.L.Bean",
+    "price": 39.95,
+    "rating": 4.9,
+    "stock": 14,
+    "description": "Heavy-duty 24 oz cotton canvas tote with reinforced double-layer base and contrast handles. Built to haul beach towels, sunscreen, books, and market finds without losing its shape.",
+    "image": "https://images.unsplash.com/photo-1505771582525-59a79c60af24?auto=format&fit=crop&w=900&q=82",
+    "category": "Beach"
+  },
+  {
+    "id": 5,
+    "name": "FreeSip 24 oz Stainless Steel Bottle",
+    "brand": "Owala",
+    "price": 29.99,
+    "rating": 4.8,
+    "stock": 32,
+    "description": "Triple-layer vacuum-insulated stainless steel bottle featuring a patented spout for upright sipping or wide-mouth swigging. Keeps water ice-cold for up to 24 hours with a leakproof locking carry loop.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=82",
+    "category": "Hydration"
+  },
+  {
+    "id": 6,
+    "name": "Arizona Essentials EVA Sandals",
+    "brand": "Birkenstock",
+    "price": 49.95,
+    "rating": 4.6,
+    "stock": 0,
+    "description": "Ultra-lightweight, waterproof one-piece EVA two-strap slides molded with Birkenstock's signature anatomical footbed. Rinse off sand and salt in seconds from poolside to boardwalk.",
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=82",
+    "category": "Clothing"
+  },
+  {
+    "id": 7,
+    "name": "Joanna Wide-Brim Straw Hat",
+    "brand": "Brixton",
+    "price": 65,
+    "rating": 4.9,
+    "stock": 9,
+    "description": "Handwoven wheat-straw sun hat with a 4-inch wide brim, teardrop crown, grosgrain ribbon band, and adjustable inner sweatband for all-day sun coverage.",
+    "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=900&q=82",
+    "category": "Accessories"
+  },
+  {
+    "id": 8,
+    "name": "XL Turkish Cotton Beach Towel",
+    "brand": "Sand Cloud",
+    "price": 58,
+    "rating": 4.9,
+    "stock": 17,
+    "description": "Hand-loomed 100% organic Turkish cotton towel that shakes off sand effortlessly, dries three times faster than plush terry, and packs down flat in any weekender bag.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=82",
+    "category": "Beach"
+  },
+  {
+    "id": 9,
+    "name": "Original Wayfarer Classic RB2140",
+    "brand": "Ray-Ban",
+    "price": 171,
+    "rating": 4.8,
+    "stock": 11,
+    "description": "Timeless high-bridge acetate frames fitted with crystal green G-15 lenses that block 100% of UVA and UVB rays while reducing coastal glare.",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=82",
+    "category": "Accessories"
+  },
+  {
+    "id": 10,
+    "name": "Baird McNutt Irish Linen Shirt",
+    "brand": "J.Crew",
+    "price": 98,
+    "rating": 4.7,
+    "stock": 15,
+    "description": "Woven from world-renowned Irish linen that softens with every wash, designed with a crisp button-down collar for humid afternoons and seaside dinners.",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=82",
+    "category": "Clothing"
+  },
+  {
+    "id": 11,
+    "name": "Mineral Sheer Matte Sunscreen SPF 30",
+    "brand": "Coola",
+    "price": 38,
+    "rating": 4.6,
+    "stock": 19,
+    "description": "Reef-friendly non-nano zinc oxide sunscreen enriched with rosehip oil and shea butter for a smooth, shine-free finish on sunny days.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=82",
+    "category": "Skincare"
+  },
+  {
+    "id": 12,
+    "name": "32 oz Wide Mouth Water Bottle",
+    "brand": "Hydro Flask",
+    "price": 44.95,
+    "rating": 4.8,
+    "stock": 28,
+    "description": "Pro-grade stainless steel bottle with TempShield double-wall insulation and a color-matched Flex Straw Cap for easy hydration on the trail or shore.",
+    "image": "https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=82",
+    "category": "Hydration"
+  },
+  {
+    "id": 13,
+    "name": "Original Universal Sport Sandals",
+    "brand": "Teva",
+    "price": 55,
+    "rating": 4.7,
+    "stock": 22,
+    "description": "Quick-dry webbing straps made from recycled plastic paired with a cushioned EVA midsole and grippy rubber outsole built for wet rocks and boardwalk strolls.",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=82",
+    "category": "Clothing"
+  },
+  {
+    "id": 14,
+    "name": "Baggies Lights 6.5 Inch Shorts",
+    "brand": "Patagonia",
+    "price": 65,
+    "rating": 4.8,
+    "stock": 16,
+    "description": "Featherlight, quick-drying recycled nylon shorts with a built-in mesh liner and drainage pockets made to transition straight from ocean swims to town errands.",
+    "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=82",
+    "category": "Clothing"
+  },
+  {
+    "id": 15,
+    "name": "UV Aqua Rich Watery Essence SPF 50+",
+    "brand": "Biore",
+    "price": 15.99,
+    "rating": 4.8,
+    "stock": 35,
+    "description": "Micro-defense watery gel formula infused with hyaluronic acid and royal jelly extract that absorbs instantly with zero white cast or sticky residue.",
+    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=82",
+    "category": "Skincare"
+  },
+  {
+    "id": 16,
+    "name": "Bogg Bag Original Large Tote",
+    "brand": "Bogg Bag",
+    "price": 90,
+    "rating": 4.9,
+    "stock": 8,
+    "description": "Tip-proof, washable EVA beach tote with a treaded non-slip bottom and customizable snap-in insert pouches that rinse clean after sandy afternoons.",
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=82",
+    "category": "Beach"
+  },
+  {
+    "id": 17,
+    "name": "Rambler 26 oz Bottle with Chug Cap",
+    "brand": "YETI",
+    "price": 40,
+    "rating": 4.9,
+    "stock": 24,
+    "description": "Kitchen-grade 18/8 stainless steel bottle engineered with a shatter-resistant TripleHaul handle and spout cap for fast gulps under the midday sun.",
+    "image": "https://images.unsplash.com/photo-1610824352934-c10d87b700cc?auto=format&fit=crop&w=900&q=82",
+    "category": "Hydration"
+  },
+  {
+    "id": 18,
+    "name": "Cayo Polarized Sunglasses",
+    "brand": "Costa Del Mar",
+    "price": 187,
+    "rating": 4.7,
+    "stock": 6,
+    "description": "Bio-resin wrap frames with Hydrolite non-slip nose pads and 580P polarized lenses engineered to cut harsh water reflection on bright offshore days.",
+    "image": "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=900&q=82",
+    "category": "Accessories"
+  },
+  {
+    "id": 19,
+    "name": "Glowscreen Broad Spectrum SPF 40",
+    "brand": "Supergoop!",
+    "price": 38,
+    "rating": 4.7,
+    "stock": 20,
+    "description": "Hydrating daily primer packed with hyaluronic acid, niacinamide, and vitamin B5 that delivers a subtle, sun-lit pearlescent glow alongside SPF 40 protection.",
+    "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=82",
+    "category": "Skincare"
+  },
+  {
+    "id": 20,
+    "name": "Premium Beach Umbrella 7.5 ft",
+    "brand": "Business & Pleasure Co.",
+    "price": 249,
+    "rating": 4.8,
+    "stock": 0,
+    "description": "Vintage-inspired UPF 50+ canvas canopy with natural cotton fringe, laminated wood pole, and a matching carry bag for effortless shade on breezy shores.",
+    "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=82",
+    "category": "Beach"
+  },
+  {
+    "id": 21,
+    "name": "Quencher H2.0 FlowState Tumbler 30 oz",
+    "brand": "Stanley",
+    "price": 35,
+    "rating": 4.7,
+    "stock": 29,
+    "description": "Recycled stainless steel insulated tumbler featuring a rotating three-position lid, reusable straw, comfort-grip handle, and a car cupholder-friendly base.",
+    "image": "https://images.unsplash.com/photo-1589365278144-c9e705f843ba?auto=format&fit=crop&w=900&q=82",
+    "category": "Hydration"
+  },
+  {
+    "id": 22,
+    "name": "Sunnies Lip Balm SPF 30",
+    "brand": "Sun Bum",
+    "price": 4.49,
+    "rating": 4.6,
+    "stock": 42,
+    "description": "Aloe and vitamin E enriched moisturizing lip balm with broad-spectrum SPF 30 protection to keep lips soft and shielded from wind and salt air.",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=900&q=82",
+    "category": "Skincare"
+  },
+  {
+    "id": 23,
+    "name": "Raffia Packable Bucket Hat",
+    "brand": "Lack of Color",
+    "price": 99,
+    "rating": 4.8,
+    "stock": 10,
+    "description": "Hand-crocheted 100% natural Madagascar raffia bucket hat with a downward-sloping brim that folds flat into luggage without creasing.",
+    "image": "https://images.unsplash.com/photo-1509635214689-98ef31ec7e82?auto=format&fit=crop&w=900&q=82",
+    "category": "Accessories"
+  },
+  {
+    "id": 24,
+    "name": "Hopper Flip 12 Soft Cooler",
+    "brand": "YETI",
+    "price": 250,
+    "rating": 4.9,
+    "stock": 5,
+    "description": "Leakproof, puncture-resistant soft-sided cooler with closed-cell rubber foam insulation that keeps drinks and picnic lunch cold through all-day boat and beach trips.",
+    "image": "https://images.unsplash.com/photo-1766560360281-d3c264734a1f?auto=format&fit=crop&w=900&q=82",
+    "category": "Beach"
+  }
+]
+}
