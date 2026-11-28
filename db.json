@@ -264,5 +264,27 @@
     "image": "https://images.unsplash.com/photo-1766560360281-d3c264734a1f?auto=format&fit=crop&w=900&q=82",
     "category": "Beach"
   }
+],
+    "category":[
+  {
+    "id": 1,
+    "name": "Accessories"
+  },
+  {
+    "id": 2,
+    "name": "Clothing"
+  },
+  {
+    "id": 3,
+    "name": "Skincare"
+  },
+  {
+    "id": 4,
+    "name": "Beach"
+  },
+  {
+    "id": 5,
+    "name": "Hydration"
+  }
 ]
 }
